@@ -1,0 +1,6 @@
+{
+  "name": "Aarav Kulkarni — Personal Profile Card",
+  "description": "Responsive personal profile card with light and dark themes, interactive skill details, live profile editing, vCard export, QR sharing, and single-file HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

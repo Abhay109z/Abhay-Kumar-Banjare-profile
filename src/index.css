@@ -1,0 +1,171 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Core executive light palette: Crisp Slate Mist + Deep Navy + Sapphire */
+  --canvas: #EEF2F6;
+  --surface: #FFFFFF;
+  --surface-subtle: #F4F7FB;
+  --surface-invert: #0F172A;
+  --line: #CBD5E1;
+  --line-soft: #E2E8F0;
+  --ink: #0F172A;
+  --ink-body: #334155;
+  --ink-muted: #475569;
+
+  /* Default accent: Sapphire */
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-text: #1D4ED8;
+  --accent-soft: #DBEAFE;
+  --accent-soft-text: #1E3A8A;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #93C5FD;
+}
+
+.dark {
+  /* Core executive dark palette: Midnight Navy + Slate Blue + Sky Sapphire */
+  --canvas: #090F1B;
+  --surface: #111A2C;
+  --surface-subtle: #162238;
+  --surface-invert: #0B1323;
+  --line: #273652;
+  --line-soft: #1E2B42;
+  --ink: #F8FAFC;
+  --ink-body: #CBD5E1;
+  --ink-muted: #94A3B8;
+
+  --accent: #2563EB;
+  --accent-hover: #3B82F6;
+  --accent-text: #60A5FA;
+  --accent-soft: #172554;
+  --accent-soft-text: #BFDBFE;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #93C5FD;
+}
+
+[data-accent="cobalt"] {
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-text: #1D4ED8;
+  --accent-soft: #DBEAFE;
+  --accent-soft-text: #1E3A8A;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #93C5FD;
+}
+.dark[data-accent="cobalt"],
+.dark [data-accent="cobalt"] {
+  --accent: #2563EB;
+  --accent-hover: #3B82F6;
+  --accent-text: #60A5FA;
+  --accent-soft: #172554;
+  --accent-soft-text: #BFDBFE;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #93C5FD;
+}
+
+[data-accent="teal"] {
+  --accent: #0F766E;
+  --accent-hover: #115E59;
+  --accent-text: #0F766E;
+  --accent-soft: #CCFBF1;
+  --accent-soft-text: #115E59;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #5EEAD4;
+}
+.dark[data-accent="teal"],
+.dark [data-accent="teal"] {
+  --accent: #0D9488;
+  --accent-hover: #14B8A6;
+  --accent-text: #5EEAD4;
+  --accent-soft: #0B3A37;
+  --accent-soft-text: #99F6E4;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #5EEAD4;
+}
+
+[data-accent="graphite"] {
+  --accent: #1E293B;
+  --accent-hover: #0F172A;
+  --accent-text: #1E293B;
+  --accent-soft: #E2E8F0;
+  --accent-soft-text: #0F172A;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #CBD5E1;
+}
+.dark[data-accent="graphite"],
+.dark [data-accent="graphite"] {
+  --accent: #3B82F6;
+  --accent-hover: #60A5FA;
+  --accent-text: #93C5FD;
+  --accent-soft: #1E293B;
+  --accent-soft-text: #E2E8F0;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #CBD5E1;
+}
+
+[data-accent="cinnabar"] {
+  --accent: #9F1239;
+  --accent-hover: #881337;
+  --accent-text: #9F1239;
+  --accent-soft: #FFE4E6;
+  --accent-soft-text: #881337;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #FDA4AF;
+}
+.dark[data-accent="cinnabar"],
+.dark [data-accent="cinnabar"] {
+  --accent: #E11D48;
+  --accent-hover: #F43F5E;
+  --accent-text: #FB7185;
+  --accent-soft: #4C0519;
+  --accent-soft-text: #FECDD3;
+  --accent-contrast: #FFFFFF;
+  --accent-on-dark: #FDA4AF;
+}
+
+html {
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+  background-color: var(--canvas);
+  color: var(--ink);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.dark body {
+  letter-spacing: 0.008em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.panel-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.panel-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(71, 85, 105, 0.45);
+  border-radius: 9999px;
+}
